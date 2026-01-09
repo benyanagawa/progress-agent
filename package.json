@@ -1,0 +1,13 @@
+{
+  "name": "progress-agent",
+  "version": "0.1.0",
+  "description": "Project-scoped progress snapshot tool for Claude Code recovery",
+  "bin": {
+    "progress-agent": "bin/progress-agent.js"
+  },
+  "type": "commonjs",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
